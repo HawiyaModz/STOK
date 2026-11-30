@@ -2,13 +2,19 @@ export default [
   {
     "id": "prod-1794918725093-lt3r",
     "name": "Soto Betawi",
-    "qty": 1,
+    "qty": 0,
     "unit": "bks",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.32",
-    "lastCalc": "Stok awal: 1 bks",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 bks",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 bks",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 bks",
         "user": "Administrator",
@@ -20,13 +26,19 @@ export default [
   {
     "id": "prod-1794918699562-0k7l",
     "name": "Nasi Uduk",
-    "qty": 1,
+    "qty": 0,
     "unit": "bks",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.31",
-    "lastCalc": "Stok awal: 1 bks",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 bks",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 bks",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 bks",
         "user": "Administrator",
@@ -38,13 +50,19 @@ export default [
   {
     "id": "prod-1794918681579-15rw",
     "name": "Meses",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.31",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -56,13 +74,19 @@ export default [
   {
     "id": "prod-1794918633021-6em5",
     "name": "Keju",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.30",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -74,13 +98,19 @@ export default [
   {
     "id": "prod-1794918615935-ig7k",
     "name": "Bawang Merah",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.30",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -92,13 +122,19 @@ export default [
   {
     "id": "prod-1794918600469-rz5m",
     "name": "Bawang Putih",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.30",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -110,13 +146,19 @@ export default [
   {
     "id": "prod-1794918589433-45t1",
     "name": "Cabe Rawit Hijau",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.29",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -128,13 +170,19 @@ export default [
   {
     "id": "prod-1794918571556-4np2",
     "name": "Cabe Merah Besar",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.29",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -146,13 +194,19 @@ export default [
   {
     "id": "prod-1794918540000-tvbe",
     "name": "Sawi Asin",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.29",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -164,13 +218,19 @@ export default [
   {
     "id": "prod-1794918457894-xfb1",
     "name": "Tahu Kukus",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.27",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -182,13 +242,19 @@ export default [
   {
     "id": "prod-1794918441836-md27",
     "name": "Beras Merah",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
-    "updatedBy": "Hadi Wijaya",
-    "updatedAt": "17 Nov 23.33",
-    "lastCalc": "Detail produk diubah: 1 gram",
-    "lastType": "add",
+    "updatedBy": "Administrator",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Detail produk diubah: 1 gram",
         "user": "Hadi Wijaya",
@@ -212,13 +278,19 @@ export default [
   {
     "id": "prod-1794918376970-gv0j",
     "name": "Beras Putih",
-    "qty": 1,
+    "qty": 0,
     "unit": "kg",
-    "updatedBy": "Hadi Wijaya",
-    "updatedAt": "17 Nov 23.35",
-    "lastCalc": "1.001 - 0.001 = 1 kg",
+    "updatedBy": "Administrator",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 kg",
     "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 kg",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "1.001 - 0.001 = 1 kg",
         "user": "Hadi Wijaya",
@@ -254,13 +326,19 @@ export default [
   {
     "id": "prod-1794918361463-c21d",
     "name": "Daun Panda",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.26",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -272,13 +350,19 @@ export default [
   {
     "id": "prod-1794918334115-pfo8",
     "name": "Daun Bawang",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.25",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -290,13 +374,19 @@ export default [
   {
     "id": "prod-1794918316465-aucp",
     "name": "Daun Pisang",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.25",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -308,13 +398,19 @@ export default [
   {
     "id": "prod-1794918284714-t9ug",
     "name": "Ikan Asin",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.24",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -326,13 +422,19 @@ export default [
   {
     "id": "prod-1794918271415-ddh9",
     "name": "Kecambah",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.24",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -344,13 +446,19 @@ export default [
   {
     "id": "prod-1794918255075-nqak",
     "name": "Bihun Mentah",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.24",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -362,13 +470,19 @@ export default [
   {
     "id": "prod-1794918231413-nzup",
     "name": "Tahu Putih Segita",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.23",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -380,13 +494,19 @@ export default [
   {
     "id": "prod-1794918200005-j3d8",
     "name": "Kol Utuh",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.23",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -398,13 +518,19 @@ export default [
   {
     "id": "prod-1794918187557-a8vb",
     "name": "Kol Potong",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.23",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -416,13 +542,19 @@ export default [
   {
     "id": "prod-1794918165515-409w",
     "name": "Wortel Potong",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.22",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -434,13 +566,19 @@ export default [
   {
     "id": "prod-1794918152115-3qh2",
     "name": "Wortel Utuh",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.22",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -452,13 +590,19 @@ export default [
   {
     "id": "prod-1794918137603-e687",
     "name": "Timun Potong",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.22",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -470,13 +614,19 @@ export default [
   {
     "id": "prod-1794918122394-32my",
     "name": "Timun Utuh",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.22",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -488,13 +638,19 @@ export default [
   {
     "id": "prod-1794918090685-jmm6",
     "name": "Toge Mentah",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.21",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -506,13 +662,19 @@ export default [
   {
     "id": "prod-1794918058564-w13c",
     "name": "Tempe Orek",
-    "qty": 1,
+    "qty": 0,
     "unit": "gram",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.20",
-    "lastCalc": "Stok awal: 1 gram",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 gram",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 gram",
         "user": "Administrator",
@@ -524,13 +686,19 @@ export default [
   {
     "id": "prod-1794918034016-7xva",
     "name": "Tahu Goreng Isi",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.20",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -542,13 +710,19 @@ export default [
   {
     "id": "prod-1794917921845-13tk",
     "name": "Kuah Laksa Betawi",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.18",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -560,13 +734,19 @@ export default [
   {
     "id": "prod-1794917889764-oet4",
     "name": "Kuah Gomeh",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.18",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -578,13 +758,19 @@ export default [
   {
     "id": "prod-1794917561159-abaj",
     "name": "Tempe Kuning",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.12",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -596,13 +782,19 @@ export default [
   {
     "id": "prod-1794917549631-x5or",
     "name": "Tahu Kuning",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.12",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -614,13 +806,19 @@ export default [
   {
     "id": "prod-1794917313129-ag08",
     "name": "Kuah Soto Ayam JKT",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.08",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -632,13 +830,19 @@ export default [
   {
     "id": "prod-1794917283503-lw66",
     "name": "Kuah Bakwan Bakso",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.08",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -650,13 +854,19 @@ export default [
   {
     "id": "prod-1794917264237-the1",
     "name": "Kuah Soto Mie",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.07",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -668,13 +878,19 @@ export default [
   {
     "id": "prod-1794917243978-hgnd",
     "name": "Sayur Asem",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.07",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -686,13 +902,19 @@ export default [
   {
     "id": "prod-1794917218583-r1nu",
     "name": "Rawon",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 19.06",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -704,13 +926,19 @@ export default [
   {
     "id": "prod-1794916586411-9n0g",
     "name": "Garang Asam",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 18.56",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -722,13 +950,19 @@ export default [
   {
     "id": "prod-1794916572515-oygl",
     "name": "Pindang Bandeng",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 18.56",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -740,13 +974,19 @@ export default [
   {
     "id": "prod-1794914962206-8396",
     "name": "Lumpia",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 18.29",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -758,13 +998,19 @@ export default [
   {
     "id": "prod-1794914904862-3kbr",
     "name": "Empal Gepuk",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 18.28",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -776,13 +1022,19 @@ export default [
   {
     "id": "prod-1794914875113-ieng",
     "name": "Kentang Semur",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 18.27",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -794,13 +1046,19 @@ export default [
   {
     "id": "prod-1794914800906-kcq5",
     "name": "Tahu Semur",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 18.26",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -812,13 +1070,19 @@ export default [
   {
     "id": "prod-1794906014545-fwvn",
     "name": "Tahu Gejrot",
-    "qty": 1,
+    "qty": 0,
     "unit": "porsi",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 16.00",
-    "lastCalc": "Stok awal: 1 porsi",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 porsi",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 porsi",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 porsi",
         "user": "Administrator",
@@ -830,13 +1094,19 @@ export default [
   {
     "id": "prod-1794905052034-xt5p",
     "name": "Kuah Gejrot",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.44",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -848,13 +1118,19 @@ export default [
   {
     "id": "prod-1794904986900-9b5y",
     "name": "Kuah Tek Tek",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.43",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -866,13 +1142,19 @@ export default [
   {
     "id": "prod-1794904877005-fh2v",
     "name": "Daging Juhi",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.41",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -884,13 +1166,19 @@ export default [
   {
     "id": "prod-1794904863793-4fx9",
     "name": "Bumbu Juhi",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.41",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -902,13 +1190,19 @@ export default [
   {
     "id": "prod-1794904734455-8eww",
     "name": "Bumbu Kerupuk Mie",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.38",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -920,13 +1214,19 @@ export default [
   {
     "id": "prod-1794904679632-1g88",
     "name": "Bumbu Asinan",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.37",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -938,13 +1238,19 @@ export default [
   {
     "id": "prod-1794904629427-6koa",
     "name": "Bumbu Bakar",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.37",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -956,13 +1262,19 @@ export default [
   {
     "id": "prod-1794904617652-gacw",
     "name": "Bumbu Sate",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.36",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -974,13 +1286,19 @@ export default [
   {
     "id": "prod-1794904597911-8fmz",
     "name": "Bumbu Tahu Telur",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.36",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -992,13 +1310,19 @@ export default [
   {
     "id": "prod-1794903221074-d98m",
     "name": "Telur Bebek",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.13",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1010,13 +1334,19 @@ export default [
   {
     "id": "prod-1794903141198-apib",
     "name": "Telur Asin",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.12",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1028,13 +1358,19 @@ export default [
   {
     "id": "prod-1794903126882-5ktg",
     "name": "Telur Ayam",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.12",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1046,13 +1382,19 @@ export default [
   {
     "id": "prod-1794903113686-59op",
     "name": "Bakso",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.11",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1064,13 +1406,19 @@ export default [
   {
     "id": "prod-1794903018635-w2r2",
     "name": "Daging kambing",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.10",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1082,13 +1430,19 @@ export default [
   {
     "id": "prod-1794902887041-3p2a",
     "name": "Pete",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.08",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1100,13 +1454,19 @@ export default [
   {
     "id": "prod-1794902726655-2tb8",
     "name": "Kuah Pempek",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.05",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1118,13 +1478,19 @@ export default [
   {
     "id": "prod-1794902713912-j7vh",
     "name": "Pempek",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.05",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1136,13 +1502,19 @@ export default [
   {
     "id": "prod-1794902622986-likk",
     "name": "Gula Rangi",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.03",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1154,13 +1526,19 @@ export default [
   {
     "id": "prod-1794902594589-w6u8",
     "name": "Rangi",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.03",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1172,13 +1550,19 @@ export default [
   {
     "id": "prod-1794902580636-lc4w",
     "name": "Sate Ayam",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.03",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1190,13 +1574,19 @@ export default [
   {
     "id": "prod-1794902566769-u5fv",
     "name": "Sate Kambing",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.02",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1208,13 +1598,19 @@ export default [
   {
     "id": "prod-1794902525984-na91",
     "name": "Empal Biasa",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.02",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1226,13 +1622,19 @@ export default [
   {
     "id": "prod-1794902437171-v3n8",
     "name": "Kentang Balado",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 15.00",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1244,13 +1646,19 @@ export default [
   {
     "id": "prod-1794902323131-yj3b",
     "name": "Adonan Bakwan Jagung",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 14.58",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1262,13 +1670,19 @@ export default [
   {
     "id": "prod-1794902301651-odtt",
     "name": "Adonan Pisang Goreng",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 14.58",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1280,13 +1694,19 @@ export default [
   {
     "id": "prod-1794902283323-o679",
     "name": "Adonan Tempe Mendoan",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 14.58",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1298,13 +1718,19 @@ export default [
   {
     "id": "prod-1794902091407-cj4j",
     "name": "Pisang",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 14.54",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1316,13 +1742,19 @@ export default [
   {
     "id": "prod-1794902022192-6wf9",
     "name": "Singkong",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 14.53",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1334,13 +1766,19 @@ export default [
   {
     "id": "prod-1794901988148-jee4",
     "name": "Tempe Mendoan",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 14.53",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1352,13 +1790,19 @@ export default [
   {
     "id": "prod-1794901414001-6sts",
     "name": "Ayam Jago",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 14.43",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1370,13 +1814,19 @@ export default [
   {
     "id": "prod-1794901399682-t0u7",
     "name": "Ayam Kuning Kids Meal",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 14.43",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1388,13 +1838,19 @@ export default [
   {
     "id": "prod-1794901370241-29pt",
     "name": "Ayam Gomeh",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 14.42",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1406,13 +1862,19 @@ export default [
   {
     "id": "prod-1794901347115-d31v",
     "name": "Ayam Kuning",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 14.42",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
@@ -1424,13 +1886,19 @@ export default [
   {
     "id": "prod-1794901321512-llbb",
     "name": "Ayam Presto",
-    "qty": 1,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Administrator",
-    "updatedAt": "17 Nov 14.42",
-    "lastCalc": "Stok awal: 1 pcs",
-    "lastType": "add",
+    "updatedAt": "30 Nov 22.08",
+    "lastCalc": "Reset stok: 1 → 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "Reset stok: 1 → 0 pcs",
+        "user": "Administrator",
+        "time": "30 Nov 22.08",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 1 pcs",
         "user": "Administrator",
