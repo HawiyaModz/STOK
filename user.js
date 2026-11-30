@@ -14,5 +14,13 @@ export default [
     "password": "hawiya",
     "role": "user",
     "createdAt": "17 Nov 19.38"
+  },
+  {
+    "id": "usr-1796051354742-0r9m",
+    "name": "Mohammad Alfin Kamal",
+    "username": "Kamal",
+    "password": "Kamal1",
+    "role": "user",
+    "createdAt": "30 Nov 22.09"
   }
 ];
