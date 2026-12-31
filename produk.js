@@ -146,13 +146,19 @@ export default [
   {
     "id": "prod-1798727925427-2p93",
     "name": "Telur Rebus",
-    "qty": 2,
+    "qty": 13,
     "unit": "pcs",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 21.38",
-    "lastCalc": "Stok awal: 2 pcs",
+    "updatedAt": "31 Des 21.47",
+    "lastCalc": "2 + 11 = 13 pcs",
     "lastType": "add",
     "history": [
+      {
+        "calc": "2 + 11 = 13 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.47",
+        "type": "add"
+      },
       {
         "calc": "Stok awal: 2 pcs",
         "user": "Hadi Wijaya",
