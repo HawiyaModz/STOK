@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798726197403-72sn",
+    "name": "kacang panjang",
+    "qty": 1.293,
+    "unit": "kg",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 21.09",
+    "lastCalc": "Stok awal: 1.293 kg",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 1.293 kg",
+        "user": "Naswan",
+        "time": "31 Des 21.09",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798726164934-jdt3",
     "name": "Protein Plant Base",
     "qty": 4,
