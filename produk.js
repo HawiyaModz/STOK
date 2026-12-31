@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798728179999-xt3w",
+    "name": "Bumbu Rujak",
+    "qty": 225,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.42",
+    "lastCalc": "Stok awal: 225 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 225 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.42",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798728157089-l0qa",
     "name": "Oncom",
     "qty": 380,
