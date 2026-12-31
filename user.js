@@ -30,5 +30,13 @@ export default [
     "password": "Sobah1",
     "role": "user",
     "createdAt": "30 Nov 22.09"
+  },
+  {
+    "id": "usr-1798724501075-49i9",
+    "name": "Naswan",
+    "username": "naswan",
+    "password": "naswan1",
+    "role": "user",
+    "createdAt": "31 Des 20.41"
   }
 ];
