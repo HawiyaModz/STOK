@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798724083523-v71b",
+    "name": "Ikan Teri",
+    "qty": 140,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 20.34",
+    "lastCalc": "Stok awal: 140 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 140 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.34",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798724017653-ssqh",
     "name": "Daun Singkong",
     "qty": 270,
