@@ -2102,13 +2102,19 @@ export default [
   {
     "id": "prod-1794914875113-ieng",
     "name": "Kentang Semur",
-    "qty": 1,
+    "qty": 19,
     "unit": "porsi",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 21.40",
-    "lastCalc": "0 + 1 = 1 porsi",
+    "updatedAt": "31 Des 23.00",
+    "lastCalc": "1 + 18 = 19 porsi",
     "lastType": "add",
     "history": [
+      {
+        "calc": "1 + 18 = 19 porsi",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 23.00",
+        "type": "add"
+      },
       {
         "calc": "0 + 1 = 1 porsi",
         "user": "Hadi Wijaya",
