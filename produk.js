@@ -2708,13 +2708,19 @@ export default [
   {
     "id": "prod-1794902525984-na91",
     "name": "Empal Biasa",
-    "qty": 4,
+    "qty": 29,
     "unit": "pcs",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 21.08",
-    "lastCalc": "0 + 4 = 4 pcs",
+    "updatedAt": "31 Des 22.57",
+    "lastCalc": "4 + 25 = 29 pcs",
     "lastType": "add",
     "history": [
+      {
+        "calc": "4 + 25 = 29 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.57",
+        "type": "add"
+      },
       {
         "calc": "0 + 4 = 4 pcs",
         "user": "Hadi Wijaya",
