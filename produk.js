@@ -2018,13 +2018,19 @@ export default [
   {
     "id": "prod-1794917218583-r1nu",
     "name": "Rawon",
-    "qty": 0,
+    "qty": 3,
     "unit": "porsi",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 porsi",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 23.08",
+    "lastCalc": "0 + 3 = 3 porsi",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 3 = 3 porsi",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 23.08",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 porsi",
         "user": "Administrator",
