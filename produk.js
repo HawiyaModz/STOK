@@ -2312,13 +2312,19 @@ export default [
   {
     "id": "prod-1794904597911-8fmz",
     "name": "Bumbu Tahu Telur",
-    "qty": 0,
+    "qty": 14,
     "unit": "pcs",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 pcs",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 22.55",
+    "lastCalc": "0 + 14 = 14 pcs",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 14 = 14 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.55",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 pcs",
         "user": "Administrator",
