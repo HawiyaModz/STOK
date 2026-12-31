@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798729129244-9g61",
+    "name": "paru goreng",
+    "qty": 1.14,
+    "unit": "kg",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 21.58",
+    "lastCalc": "Stok awal: 1.14 kg",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 1.14 kg",
+        "user": "Naswan",
+        "time": "31 Des 21.58",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798729095519-r9zp",
     "name": "daging goreng",
     "qty": 3.455,
