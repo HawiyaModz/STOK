@@ -1,1 +1,12 @@
-export default [];
+export default [
+  {
+    "id": "chat-1798740350969-3hrc",
+    "userId": "usr-1794919099152-pbfr",
+    "userName": "Hadi Wijaya",
+    "userRole": "user",
+    "text": "hai",
+    "timestamp": 1798740350969,
+    "monthKey": "2026-12",
+    "timeLabel": "01 Jan 01.05"
+  }
+];
