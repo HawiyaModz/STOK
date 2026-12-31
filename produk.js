@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798729048491-7902",
+    "name": "kikil",
+    "qty": 2,
+    "unit": "bks",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 21.57",
+    "lastCalc": "Stok awal: 2 bks",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 2 bks",
+        "user": "Naswan",
+        "time": "31 Des 21.57",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798729026932-4d78",
     "name": "paru",
     "qty": 3,
