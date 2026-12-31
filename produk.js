@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798726164934-jdt3",
+    "name": "Protein Plant Base",
+    "qty": 4,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.09",
+    "lastCalc": "Stok awal: 4 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 4 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.09",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798726006879-r1m0",
     "name": "Kacang Teri Ulam",
     "qty": 1,
