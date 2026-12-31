@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798728035802-8n7b",
+    "name": "Bihun Rebus",
+    "qty": 307,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.40",
+    "lastCalc": "Stok awal: 307 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 307 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.40",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798727992819-otpz",
     "name": "Telur Coklat",
     "qty": 2,
