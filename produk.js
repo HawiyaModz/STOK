@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798723654411-4f8h",
+    "name": "Bumbu Kampung",
+    "qty": 172,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 20.27",
+    "lastCalc": "Stok awal: 172 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 172 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.27",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798723587643-e4jz",
     "name": "Duan Kucai",
     "qty": 25,
