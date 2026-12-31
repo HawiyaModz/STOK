@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732248724-crq0",
+    "name": "Bumbu Tahu Kuning",
+    "qty": 3,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 22.50",
+    "lastCalc": "Stok awal: 3 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 3 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.50",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732213759-lm9j",
     "name": "kentang utuh",
     "qty": 3.73,
