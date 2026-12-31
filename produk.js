@@ -1802,13 +1802,19 @@ export default [
   {
     "id": "prod-1794917889764-oet4",
     "name": "Kuah Gomeh",
-    "qty": 0,
+    "qty": 17,
     "unit": "porsi",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 porsi",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 23.03",
+    "lastCalc": "0 + 17 = 17 porsi",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 17 = 17 porsi",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 23.03",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 porsi",
         "user": "Administrator",
