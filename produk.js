@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732135333-ns77",
+    "name": "kangkung",
+    "qty": 539,
+    "unit": "gram",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.48",
+    "lastCalc": "Stok awal: 539 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 539 gram",
+        "user": "Naswan",
+        "time": "31 Des 22.48",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732103060-8ob6",
     "name": "bayem",
     "qty": 156,
