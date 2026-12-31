@@ -1952,13 +1952,19 @@ export default [
   {
     "id": "prod-1794917264237-the1",
     "name": "Kuah Soto Mie",
-    "qty": 0,
+    "qty": 13,
     "unit": "porsi",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 porsi",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 23.04",
+    "lastCalc": "0 + 13 = 13 porsi",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 13 = 13 porsi",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 23.04",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 porsi",
         "user": "Administrator",
