@@ -1,23 +1,5 @@
 export default [
   {
-    "id": "prod-1798728753285-wi09",
-    "name": "bumbu nasduk",
-    "qty": 7,
-    "unit": "pcs",
-    "updatedBy": "Naswan",
-    "updatedAt": "31 Des 21.52",
-    "lastCalc": "Stok awal: 7 pcs",
-    "lastType": "add",
-    "history": [
-      {
-        "calc": "Stok awal: 7 pcs",
-        "user": "Naswan",
-        "time": "31 Des 21.52",
-        "type": "add"
-      }
-    ]
-  },
-  {
     "id": "prod-1798728521143-fkmk",
     "name": "Lada Halus",
     "qty": 77,
