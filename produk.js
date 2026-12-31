@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798728477061-0gb1",
+    "name": "Mecin",
+    "qty": 96,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.47",
+    "lastCalc": "Stok awal: 96 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 96 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.47",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798728391427-2xut",
     "name": "Ketupat",
     "qty": 2.5,
