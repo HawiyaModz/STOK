@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798728370747-659m",
+    "name": "Lontong",
+    "qty": 15,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.46",
+    "lastCalc": "Stok awal: 15 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 15 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.46",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798728179999-xt3w",
     "name": "Bumbu Rujak",
     "qty": 225,
