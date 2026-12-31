@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798728504937-9rxn",
+    "name": "Garem",
+    "qty": 93,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.48",
+    "lastCalc": "Stok awal: 93 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 93 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.48",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798728493779-5d6b",
     "name": "Gula Pasir",
     "qty": 127,
