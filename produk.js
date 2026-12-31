@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798728107239-z9as",
+    "name": "Tempe Goreng",
+    "qty": 10,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.41",
+    "lastCalc": "Stok awal: 10 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 10 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.41",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798728035802-8n7b",
     "name": "Bihun Rebus",
     "qty": 307,
