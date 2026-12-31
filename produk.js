@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798733529257-2wql",
+    "name": "Kuah Kerupuk Mie",
+    "qty": 23,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 23.12",
+    "lastCalc": "Stok awal: 23 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 23 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 23.12",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732858023-vtoj",
     "name": "tomat merah",
     "qty": 151,
