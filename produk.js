@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732182689-1t54",
+    "name": "jagung utuh",
+    "qty": 2.906,
+    "unit": "kg",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.49",
+    "lastCalc": "Stok awal: 2.906 kg",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 2.906 kg",
+        "user": "Naswan",
+        "time": "31 Des 22.49",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732167348-myjk",
     "name": "daging semur",
     "qty": 39,
