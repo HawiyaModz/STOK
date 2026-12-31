@@ -1,14 +1,20 @@
 export default [
   {
     "id": "prod-1798724259173-agkn",
-    "name": "bonles",
+    "name": "Ayam Bonles",
     "qty": 240,
     "unit": "gram",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 20.37",
-    "lastCalc": "Stok awal: 240 gram",
+    "updatedAt": "31 Des 20.38",
+    "lastCalc": "Detail produk diubah: 240 gram",
     "lastType": "add",
     "history": [
+      {
+        "calc": "Detail produk diubah: 240 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.38",
+        "type": "edit"
+      },
       {
         "calc": "Stok awal: 240 gram",
         "user": "Hadi Wijaya",
