@@ -578,13 +578,19 @@ export default [
   {
     "id": "prod-1798728179999-xt3w",
     "name": "Bumbu Rujak",
-    "qty": 1.425,
+    "qty": 2.425,
     "unit": "kg",
     "updatedBy": "Naswan",
-    "updatedAt": "31 Des 23.18",
-    "lastCalc": "1697.425 - 1696 = 1.425 kg",
-    "lastType": "sub",
+    "updatedAt": "31 Des 23.19",
+    "lastCalc": "1.425 + 1 = 2.425 kg",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "1.425 + 1 = 2.425 kg",
+        "user": "Naswan",
+        "time": "31 Des 23.19",
+        "type": "add"
+      },
       {
         "calc": "1697.425 - 1696 = 1.425 kg",
         "user": "Naswan",
