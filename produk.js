@@ -1,14 +1,20 @@
 export default [
   {
     "id": "prod-1798723687237-3pgk",
-    "name": "bumbu nasi goreng ayam",
+    "name": "bumbu Nasi Goreng ayam",
     "qty": 197,
     "unit": "gram",
     "updatedBy": "Hadi Wijaya",
     "updatedAt": "31 Des 20.28",
-    "lastCalc": "Stok awal: 197 gram",
+    "lastCalc": "Detail produk diubah: 197 gram",
     "lastType": "add",
     "history": [
+      {
+        "calc": "Detail produk diubah: 197 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.28",
+        "type": "edit"
+      },
       {
         "calc": "Stok awal: 197 gram",
         "user": "Hadi Wijaya",
