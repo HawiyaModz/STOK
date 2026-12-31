@@ -578,13 +578,19 @@ export default [
   {
     "id": "prod-1794918284714-t9ug",
     "name": "Ikan Asin",
-    "qty": 0,
+    "qty": 201,
     "unit": "gram",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 gram",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 20.39",
+    "lastCalc": "0 + 201 = 201 gram",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 201 = 201 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.39",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 gram",
         "user": "Administrator",
