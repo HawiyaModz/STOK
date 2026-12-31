@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732858023-vtoj",
+    "name": "tomat merah",
+    "qty": 151,
+    "unit": "gram",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 23.00",
+    "lastCalc": "Stok awal: 151 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 151 gram",
+        "user": "Naswan",
+        "time": "31 Des 23.00",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732751199-sm2v",
     "name": "kol serut",
     "qty": 158,
