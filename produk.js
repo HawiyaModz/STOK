@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732167348-myjk",
+    "name": "daging semur",
+    "qty": 26,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 22.49",
+    "lastCalc": "Stok awal: 26 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 26 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.49",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732155349-ovvw",
     "name": "labu",
     "qty": 982,
