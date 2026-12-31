@@ -25,14 +25,20 @@ export default [
   },
   {
     "id": "prod-1798723951660-935q",
-    "name": "sambal sereh",
+    "name": "Sambal Sereh",
     "qty": 218,
     "unit": "gram",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 20.32",
-    "lastCalc": "Stok awal: 218 gram",
+    "updatedAt": "31 Des 20.34",
+    "lastCalc": "Detail produk diubah: 218 gram",
     "lastType": "add",
     "history": [
+      {
+        "calc": "Detail produk diubah: 218 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.34",
+        "type": "edit"
+      },
       {
         "calc": "Stok awal: 218 gram",
         "user": "Hadi Wijaya",
