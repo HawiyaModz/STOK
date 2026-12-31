@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732031875-oc96",
+    "name": "kuah semur",
+    "qty": 1,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 22.47",
+    "lastCalc": "Stok awal: 1 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 1 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.47",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798731905803-7k84",
     "name": "perkedel goreng",
     "qty": 8,
