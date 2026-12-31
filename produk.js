@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732063285-ztkd",
+    "name": "kremes akun",
+    "qty": 7,
+    "unit": "bks",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.47",
+    "lastCalc": "Stok awal: 7 bks",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 7 bks",
+        "user": "Naswan",
+        "time": "31 Des 22.47",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732031875-oc96",
     "name": "kuah semur",
     "qty": 1,
