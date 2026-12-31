@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798724259173-agkn",
+    "name": "bonles",
+    "qty": 240,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 20.37",
+    "lastCalc": "Stok awal: 240 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 240 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.37",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798724083523-v71b",
     "name": "Ikan Teri",
     "qty": 140,
