@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732103060-8ob6",
+    "name": "bayem",
+    "qty": 156,
+    "unit": "gram",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.48",
+    "lastCalc": "Stok awal: 156 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 156 gram",
+        "user": "Naswan",
+        "time": "31 Des 22.48",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732089861-7cgt",
     "name": "Kuah Mie Kangkung",
     "qty": 7,
