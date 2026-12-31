@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732659275-7xk0",
+    "name": "nasi merah jadi",
+    "qty": 2.105,
+    "unit": "kg",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.57",
+    "lastCalc": "Stok awal: 2.105 kg",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 2.105 kg",
+        "user": "Naswan",
+        "time": "31 Des 22.57",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732594674-4qgs",
     "name": "garmix",
     "qty": 1.055,
