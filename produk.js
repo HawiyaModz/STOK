@@ -554,13 +554,19 @@ export default [
   {
     "id": "prod-1794918725093-lt3r",
     "name": "Soto Betawi",
-    "qty": 0,
+    "qty": 16,
     "unit": "bks",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 bks",
-    "lastType": "sub",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 21.55",
+    "lastCalc": "0 + 16 = 16 bks",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 16 = 16 bks",
+        "user": "Naswan",
+        "time": "31 Des 21.55",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 bks",
         "user": "Administrator",
