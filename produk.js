@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798723783492-bqz2",
+    "name": "Bumbu Nasi Goreng Pete",
+    "qty": 232,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 20.29",
+    "lastCalc": "Stok awal: 232 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 232 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.29",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798723687237-3pgk",
     "name": "bumbu Nasi Goreng ayam",
     "qty": 197,
