@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732213759-lm9j",
+    "name": "kentang utuh",
+    "qty": 3.73,
+    "unit": "kg",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.50",
+    "lastCalc": "Stok awal: 3.73 kg",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 3.73 kg",
+        "user": "Naswan",
+        "time": "31 Des 22.50",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732182689-1t54",
     "name": "jagung utuh",
     "qty": 2.906,
