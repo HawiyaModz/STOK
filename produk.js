@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798727157159-u079",
+    "name": "Daun Selada",
+    "qty": 128,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.25",
+    "lastCalc": "Stok awal: 128 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 128 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.25",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798726559544-231p",
     "name": "Mie Spaghetti",
     "qty": 4.485,
