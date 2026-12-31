@@ -2048,13 +2048,19 @@ export default [
   {
     "id": "prod-1794916586411-9n0g",
     "name": "Garang Asam",
-    "qty": 0,
+    "qty": 8,
     "unit": "porsi",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 porsi",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 23.09",
+    "lastCalc": "0 + 8 = 8 porsi",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 8 = 8 porsi",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 23.09",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 porsi",
         "user": "Administrator",
