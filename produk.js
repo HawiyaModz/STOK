@@ -1442,13 +1442,19 @@ export default [
   {
     "id": "prod-1794914875113-ieng",
     "name": "Kentang Semur",
-    "qty": 0,
+    "qty": 1,
     "unit": "porsi",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 porsi",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.40",
+    "lastCalc": "0 + 1 = 1 porsi",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 1 = 1 porsi",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.40",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 porsi",
         "user": "Administrator",
