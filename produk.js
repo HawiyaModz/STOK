@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732584565-fkay",
+    "name": "bumbu gado gado",
+    "qty": 23,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 22.56",
+    "lastCalc": "Stok awal: 23 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 23 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.56",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732473944-jsor",
     "name": "Asinan buah",
     "qty": 10,
