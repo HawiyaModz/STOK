@@ -2426,13 +2426,19 @@ export default [
   {
     "id": "prod-1794904629427-6koa",
     "name": "Bumbu Bakar",
-    "qty": 2,
+    "qty": 27,
     "unit": "pcs",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 21.40",
-    "lastCalc": "0 + 2 = 2 pcs",
+    "updatedAt": "31 Des 23.13",
+    "lastCalc": "2 + 25 = 27 pcs",
     "lastType": "add",
     "history": [
+      {
+        "calc": "2 + 25 = 27 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 23.13",
+        "type": "add"
+      },
       {
         "calc": "0 + 2 = 2 pcs",
         "user": "Hadi Wijaya",
