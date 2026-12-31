@@ -1466,13 +1466,19 @@ export default [
   {
     "id": "prod-1794918284714-t9ug",
     "name": "Ikan Asin",
-    "qty": 201,
+    "qty": 402,
     "unit": "gram",
-    "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 20.39",
-    "lastCalc": "0 + 201 = 201 gram",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 23.15",
+    "lastCalc": "201 + 201 = 402 gram",
     "lastType": "add",
     "history": [
+      {
+        "calc": "201 + 201 = 402 gram",
+        "user": "Naswan",
+        "time": "31 Des 23.15",
+        "type": "add"
+      },
       {
         "calc": "0 + 201 = 201 gram",
         "user": "Hadi Wijaya",
