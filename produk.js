@@ -3188,13 +3188,19 @@ export default [
   {
     "id": "prod-1794901347115-d31v",
     "name": "Ayam Kuning",
-    "qty": 21,
+    "qty": 49,
     "unit": "pcs",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 23.16",
-    "lastCalc": "9 + 12 = 21 pcs",
+    "updatedAt": "31 Des 23.17",
+    "lastCalc": "21 + 28 = 49 pcs",
     "lastType": "add",
     "history": [
+      {
+        "calc": "21 + 28 = 49 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 23.17",
+        "type": "add"
+      },
       {
         "calc": "9 + 12 = 21 pcs",
         "user": "Hadi Wijaya",
