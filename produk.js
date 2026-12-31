@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798735019190-vrl3",
+    "name": "kol acar",
+    "qty": 2.815,
+    "unit": "kg",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 23.36",
+    "lastCalc": "Stok awal: 2.815 kg",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 2.815 kg",
+        "user": "Naswan",
+        "time": "31 Des 23.36",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798734118832-6k0b",
     "name": "daun seledri",
     "qty": 251,
