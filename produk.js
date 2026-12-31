@@ -1628,13 +1628,19 @@ export default [
   {
     "id": "prod-1794903113686-59op",
     "name": "Bakso",
-    "qty": 0,
+    "qty": 13,
     "unit": "pcs",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 pcs",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.03",
+    "lastCalc": "0 + 13 = 13 pcs",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 13 = 13 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.03",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 pcs",
         "user": "Administrator",
