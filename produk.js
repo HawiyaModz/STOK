@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798733628717-n7z4",
+    "name": "koya",
+    "qty": 5,
+    "unit": "bks",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 23.13",
+    "lastCalc": "Stok awal: 5 bks",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 5 bks",
+        "user": "Naswan",
+        "time": "31 Des 23.13",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798733529257-2wql",
     "name": "Kuah Kerupuk Mie",
     "qty": 23,
