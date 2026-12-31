@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798728127000-7sgw",
+    "name": "Batagor",
+    "qty": 2,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.42",
+    "lastCalc": "Stok awal: 2 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 2 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.42",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798728107239-z9as",
     "name": "Tempe Goreng",
     "qty": 10,
