@@ -620,13 +620,19 @@ export default [
   {
     "id": "prod-1794918271415-ddh9",
     "name": "Kecambah",
-    "qty": 0,
+    "qty": 182,
     "unit": "gram",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 gram",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.04",
+    "lastCalc": "0 + 182 = 182 gram",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 182 = 182 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.04",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 gram",
         "user": "Administrator",
