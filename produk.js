@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798729026932-4d78",
+    "name": "paru",
+    "qty": 3,
+    "unit": "bks",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 21.57",
+    "lastCalc": "Stok awal: 3 bks",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 3 bks",
+        "user": "Naswan",
+        "time": "31 Des 21.57",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798728521143-fkmk",
     "name": "Lada Halus",
     "qty": 77,
