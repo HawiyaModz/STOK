@@ -674,13 +674,19 @@ export default [
   {
     "id": "prod-1794918231413-nzup",
     "name": "Tahu Putih Segita",
-    "qty": 0,
+    "qty": 7,
     "unit": "pcs",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 pcs",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.05",
+    "lastCalc": "0 + 7 = 7 pcs",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 7 = 7 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.05",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 pcs",
         "user": "Administrator",
