@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798726559544-231p",
+    "name": "Mie Spaghetti",
+    "qty": 4.485,
+    "unit": "kg",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.15",
+    "lastCalc": "Stok awal: 4.485 kg",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 4.485 kg",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.15",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798726197403-72sn",
     "name": "kacang panjang",
     "qty": 1.293,
