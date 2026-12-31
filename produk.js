@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798727992819-otpz",
+    "name": "Telur Coklat",
+    "qty": 2,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.39",
+    "lastCalc": "Stok awal: 2 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 2 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.39",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798727925427-2p93",
     "name": "Telur Rebus",
     "qty": 2,
