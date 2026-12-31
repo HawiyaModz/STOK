@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732473944-jsor",
+    "name": "Asinan buah",
+    "qty": 10,
+    "unit": "porsi",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 22.54",
+    "lastCalc": "Stok awal: 10 porsi",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 10 porsi",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.54",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732279298-3s8o",
     "name": "kremes presto",
     "qty": 5,
