@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798725976220-g3sc",
+    "name": "Daging Ulam",
+    "qty": 7,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.06",
+    "lastCalc": "Stok awal: 7 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 7 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.06",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798724259173-agkn",
     "name": "Ayam Bonles",
     "qty": 240,
