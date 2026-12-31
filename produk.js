@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798728157089-l0qa",
+    "name": "Oncom",
+    "qty": 380,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.42",
+    "lastCalc": "Stok awal: 380 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 380 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.42",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798728127000-7sgw",
     "name": "Batagor",
     "qty": 2,
