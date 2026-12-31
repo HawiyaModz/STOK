@@ -44,13 +44,19 @@ export default [
   {
     "id": "prod-1798724017653-ssqh",
     "name": "Daun Singkong",
-    "qty": 271,
+    "qty": 270,
     "unit": "gram",
     "updatedBy": "Hadi Wijaya",
     "updatedAt": "31 Des 20.52",
-    "lastCalc": "270 + 1 = 271 gram",
-    "lastType": "add",
+    "lastCalc": "271 - 1 = 270 gram",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "271 - 1 = 270 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.52",
+        "type": "sub"
+      },
       {
         "calc": "270 + 1 = 271 gram",
         "user": "Hadi Wijaya",
