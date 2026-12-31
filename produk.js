@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798728493779-5d6b",
+    "name": "Gula Pasir",
+    "qty": 127,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.48",
+    "lastCalc": "Stok awal: 127 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 127 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.48",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798728477061-0gb1",
     "name": "Mecin",
     "qty": 96,
