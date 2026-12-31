@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798728391427-2xut",
+    "name": "Ketupat",
+    "qty": 2.5,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.46",
+    "lastCalc": "Stok awal: 2.5 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 2.5 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.46",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798728370747-659m",
     "name": "Lontong",
     "qty": 15,
