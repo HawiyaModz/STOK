@@ -1814,13 +1814,19 @@ export default [
   {
     "id": "prod-1794914800906-kcq5",
     "name": "Tahu Semur",
-    "qty": 0,
+    "qty": 10,
     "unit": "porsi",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 porsi",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 22.46",
+    "lastCalc": "0 + 10 = 10 porsi",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 10 = 10 porsi",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.46",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 porsi",
         "user": "Administrator",
