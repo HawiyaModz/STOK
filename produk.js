@@ -2,13 +2,19 @@ export default [
   {
     "id": "prod-1798732167348-myjk",
     "name": "daging semur",
-    "qty": 26,
+    "qty": 39,
     "unit": "pcs",
     "updatedBy": "Hadi Wijaya",
     "updatedAt": "31 Des 22.49",
-    "lastCalc": "Stok awal: 26 pcs",
+    "lastCalc": "26 + 13 = 39 pcs",
     "lastType": "add",
     "history": [
+      {
+        "calc": "26 + 13 = 39 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.49",
+        "type": "add"
+      },
       {
         "calc": "Stok awal: 26 pcs",
         "user": "Hadi Wijaya",
