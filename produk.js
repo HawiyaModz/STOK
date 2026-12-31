@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798734118832-6k0b",
+    "name": "daun seledri",
+    "qty": 251,
+    "unit": "gram",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 23.21",
+    "lastCalc": "Stok awal: 251 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 251 gram",
+        "user": "Naswan",
+        "time": "31 Des 23.21",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798733628717-n7z4",
     "name": "koya",
     "qty": 5,
