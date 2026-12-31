@@ -578,13 +578,19 @@ export default [
   {
     "id": "prod-1794918699562-0k7l",
     "name": "Nasi Uduk",
-    "qty": 0,
+    "qty": 7,
     "unit": "bks",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 bks",
-    "lastType": "sub",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 21.53",
+    "lastCalc": "0 + 7 = 7 bks",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 7 = 7 bks",
+        "user": "Naswan",
+        "time": "31 Des 21.53",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 bks",
         "user": "Administrator",
