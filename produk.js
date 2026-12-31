@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732751199-sm2v",
+    "name": "kol serut",
+    "qty": 158,
+    "unit": "gram",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.59",
+    "lastCalc": "Stok awal: 158 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 158 gram",
+        "user": "Naswan",
+        "time": "31 Des 22.59",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732659275-7xk0",
     "name": "nasi merah jadi",
     "qty": 2.105,
