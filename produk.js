@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798723951660-935q",
+    "name": "sambal sereh",
+    "qty": 218,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 20.32",
+    "lastCalc": "Stok awal: 218 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 218 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.32",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798723783492-bqz2",
     "name": "Bumbu Nasi Goreng Pete",
     "qty": 232,
