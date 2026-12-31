@@ -1466,13 +1466,19 @@ export default [
   {
     "id": "prod-1794918334115-pfo8",
     "name": "Daun Bawang",
-    "qty": 144,
-    "unit": "gram",
-    "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 20.35",
-    "lastCalc": "0 + 144 = 144 gram",
+    "qty": 1.44,
+    "unit": "kg",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 23.22",
+    "lastCalc": "144 + 1296 = 1.44 kg",
     "lastType": "add",
     "history": [
+      {
+        "calc": "144 + 1296 = 1.44 kg",
+        "user": "Naswan",
+        "time": "31 Des 23.22",
+        "type": "add"
+      },
       {
         "calc": "0 + 144 = 144 gram",
         "user": "Hadi Wijaya",
