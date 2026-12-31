@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732089861-7cgt",
+    "name": "Kuah Mie Kangkung",
+    "qty": 7,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 22.48",
+    "lastCalc": "Stok awal: 7 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 7 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.48",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732063285-ztkd",
     "name": "kremes akun",
     "qty": 7,
