@@ -1478,13 +1478,19 @@ export default [
   {
     "id": "prod-1794917561159-abaj",
     "name": "Tempe Kuning",
-    "qty": 11,
+    "qty": 31,
     "unit": "pcs",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 20.19",
-    "lastCalc": "0 + 11 = 11 pcs",
+    "updatedAt": "31 Des 22.44",
+    "lastCalc": "11 + 20 = 31 pcs",
     "lastType": "add",
     "history": [
+      {
+        "calc": "11 + 20 = 31 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.44",
+        "type": "add"
+      },
       {
         "calc": "0 + 11 = 11 pcs",
         "user": "Hadi Wijaya",
