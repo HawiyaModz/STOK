@@ -1892,13 +1892,19 @@ export default [
   {
     "id": "prod-1794917313129-ag08",
     "name": "Kuah Soto Ayam JKT",
-    "qty": 0,
+    "qty": 25,
     "unit": "porsi",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 porsi",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 23.05",
+    "lastCalc": "0 + 25 = 25 porsi",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 25 = 25 porsi",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 23.05",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 porsi",
         "user": "Administrator",
