@@ -536,13 +536,19 @@ export default [
   {
     "id": "prod-1794918615935-ig7k",
     "name": "Bawang Merah",
-    "qty": 0,
+    "qty": 39,
     "unit": "gram",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 gram",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.43",
+    "lastCalc": "0 + 39 = 39 gram",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 39 = 39 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.43",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 gram",
         "user": "Administrator",
