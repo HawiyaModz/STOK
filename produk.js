@@ -128,13 +128,19 @@ export default [
   {
     "id": "prod-1798732279298-3s8o",
     "name": "kremes presto",
-    "qty": 5,
+    "qty": 0,
     "unit": "bks",
     "updatedBy": "Naswan",
-    "updatedAt": "31 Des 22.51",
-    "lastCalc": "Stok awal: 5 bks",
-    "lastType": "add",
+    "updatedAt": "31 Des 23.13",
+    "lastCalc": "5 - 5 = 0 bks",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "5 - 5 = 0 bks",
+        "user": "Naswan",
+        "time": "31 Des 23.13",
+        "type": "sub"
+      },
       {
         "calc": "Stok awal: 5 bks",
         "user": "Naswan",
