@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732155349-ovvw",
+    "name": "labu",
+    "qty": 982,
+    "unit": "gram",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.49",
+    "lastCalc": "Stok awal: 982 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 982 gram",
+        "user": "Naswan",
+        "time": "31 Des 22.49",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732135333-ns77",
     "name": "kangkung",
     "qty": 539,
