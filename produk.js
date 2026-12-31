@@ -818,13 +818,19 @@ export default [
   {
     "id": "prod-1794918231413-nzup",
     "name": "Tahu Putih Segita",
-    "qty": 7,
+    "qty": 9,
     "unit": "pcs",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 21.05",
-    "lastCalc": "0 + 7 = 7 pcs",
+    "updatedAt": "31 Des 21.39",
+    "lastCalc": "7 + 2 = 9 pcs",
     "lastType": "add",
     "history": [
+      {
+        "calc": "7 + 2 = 9 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.39",
+        "type": "add"
+      },
       {
         "calc": "0 + 7 = 7 pcs",
         "user": "Hadi Wijaya",
