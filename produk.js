@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798731905803-7k84",
+    "name": "perkedel goreng",
+    "qty": 8,
+    "unit": "pcs",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.45",
+    "lastCalc": "Stok awal: 8 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 8 pcs",
+        "user": "Naswan",
+        "time": "31 Des 22.45",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798729153262-m8qy",
     "name": "kikil goreng",
     "qty": 1.175,
