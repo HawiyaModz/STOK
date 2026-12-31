@@ -272,13 +272,19 @@ export default [
   {
     "id": "prod-1798728107239-z9as",
     "name": "Tempe Goreng",
-    "qty": 10,
+    "qty": 45,
     "unit": "pcs",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 21.41",
-    "lastCalc": "Stok awal: 10 pcs",
+    "updatedAt": "31 Des 22.45",
+    "lastCalc": "10 + 35 = 45 pcs",
     "lastType": "add",
     "history": [
+      {
+        "calc": "10 + 35 = 45 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.45",
+        "type": "add"
+      },
       {
         "calc": "Stok awal: 10 pcs",
         "user": "Hadi Wijaya",
