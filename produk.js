@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732594674-4qgs",
+    "name": "garmix",
+    "qty": 1.055,
+    "unit": "kg",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.56",
+    "lastCalc": "Stok awal: 1.055 kg",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 1.055 kg",
+        "user": "Naswan",
+        "time": "31 Des 22.56",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732584565-fkay",
     "name": "bumbu gado gado",
     "qty": 23,
