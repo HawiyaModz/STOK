@@ -1190,13 +1190,19 @@ export default [
   {
     "id": "prod-1794918361463-c21d",
     "name": "Daun Panda",
-    "qty": 0,
+    "qty": 457,
     "unit": "gram",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 gram",
-    "lastType": "sub",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.50",
+    "lastCalc": "0 + 457 = 457 gram",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 457 = 457 gram",
+        "user": "Naswan",
+        "time": "31 Des 22.50",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 gram",
         "user": "Administrator",
