@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798732279298-3s8o",
+    "name": "kremes presto",
+    "qty": 5,
+    "unit": "bks",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 22.51",
+    "lastCalc": "Stok awal: 5 bks",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 5 bks",
+        "user": "Naswan",
+        "time": "31 Des 22.51",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798732248724-crq0",
     "name": "Bumbu Tahu Kuning",
     "qty": 3,
