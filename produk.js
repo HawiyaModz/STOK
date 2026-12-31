@@ -2366,13 +2366,19 @@ export default [
   {
     "id": "prod-1794905052034-xt5p",
     "name": "Kuah Gejrot",
-    "qty": 0,
+    "qty": 16,
     "unit": "pcs",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 pcs",
-    "lastType": "sub",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 23.28",
+    "lastCalc": "0 + 16 = 16 pcs",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 16 = 16 pcs",
+        "user": "Naswan",
+        "time": "31 Des 23.28",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 pcs",
         "user": "Administrator",
