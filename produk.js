@@ -1160,13 +1160,19 @@ export default [
   {
     "id": "prod-1794918615935-ig7k",
     "name": "Bawang Merah",
-    "qty": 39,
+    "qty": 817,
     "unit": "gram",
-    "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 21.43",
-    "lastCalc": "0 + 39 = 39 gram",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 23.20",
+    "lastCalc": "39 + 778 = 817 gram",
     "lastType": "add",
     "history": [
+      {
+        "calc": "39 + 778 = 817 gram",
+        "user": "Naswan",
+        "time": "31 Des 23.20",
+        "type": "add"
+      },
       {
         "calc": "0 + 39 = 39 gram",
         "user": "Hadi Wijaya",
