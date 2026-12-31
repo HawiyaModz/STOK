@@ -19,14 +19,20 @@ export default [
   },
   {
     "id": "prod-1798723654411-4f8h",
-    "name": "Bumbu Kampung",
+    "name": "Bumbu Nasi Goreng Kampung",
     "qty": 172,
     "unit": "gram",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 20.27",
-    "lastCalc": "Stok awal: 172 gram",
+    "updatedAt": "31 Des 20.28",
+    "lastCalc": "Detail produk diubah: 172 gram",
     "lastType": "add",
     "history": [
+      {
+        "calc": "Detail produk diubah: 172 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.28",
+        "type": "edit"
+      },
       {
         "calc": "Stok awal: 172 gram",
         "user": "Hadi Wijaya",
