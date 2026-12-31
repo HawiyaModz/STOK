@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798727899429-krkc",
+    "name": "Kentang Goreng Dadu",
+    "qty": 318,
+    "unit": "gram",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.38",
+    "lastCalc": "Stok awal: 318 gram",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 318 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.38",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798727157159-u079",
     "name": "Daun Selada",
     "qty": 128,
