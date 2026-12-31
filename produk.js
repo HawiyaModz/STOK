@@ -1802,13 +1802,19 @@ export default [
   {
     "id": "prod-1794917283503-lw66",
     "name": "Kuah Bakwan Bakso",
-    "qty": 7,
+    "qty": 29,
     "unit": "porsi",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 22.52",
-    "lastCalc": "0 + 7 = 7 porsi",
+    "updatedAt": "31 Des 22.53",
+    "lastCalc": "7 + 22 = 29 porsi",
     "lastType": "add",
     "history": [
+      {
+        "calc": "7 + 22 = 29 porsi",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 22.53",
+        "type": "add"
+      },
       {
         "calc": "0 + 7 = 7 porsi",
         "user": "Hadi Wijaya",
