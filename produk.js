@@ -584,13 +584,19 @@ export default [
   {
     "id": "prod-1794918589433-45t1",
     "name": "Cabe Rawit Hijau",
-    "qty": 0,
+    "qty": 50,
     "unit": "gram",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 gram",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.43",
+    "lastCalc": "0 + 50 = 50 gram",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 50 = 50 gram",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.43",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 gram",
         "user": "Administrator",
