@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798729153262-m8qy",
+    "name": "kikil goreng",
+    "qty": 1.175,
+    "unit": "kg",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 21.59",
+    "lastCalc": "Stok awal: 1.175 kg",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 1.175 kg",
+        "user": "Naswan",
+        "time": "31 Des 21.59",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798729129244-9g61",
     "name": "paru goreng",
     "qty": 1.14,
