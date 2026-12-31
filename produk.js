@@ -578,13 +578,19 @@ export default [
   {
     "id": "prod-1798728179999-xt3w",
     "name": "Bumbu Rujak",
-    "qty": 225,
-    "unit": "gram",
-    "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 21.42",
-    "lastCalc": "Stok awal: 225 gram",
+    "qty": 1.425,
+    "unit": "kg",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 23.17",
+    "lastCalc": "225 + 1200 = 1.425 kg",
     "lastType": "add",
     "history": [
+      {
+        "calc": "225 + 1200 = 1.425 kg",
+        "user": "Naswan",
+        "time": "31 Des 23.17",
+        "type": "add"
+      },
       {
         "calc": "Stok awal: 225 gram",
         "user": "Hadi Wijaya",
