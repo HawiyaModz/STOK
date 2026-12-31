@@ -1370,13 +1370,19 @@ export default [
   {
     "id": "prod-1794903126882-5ktg",
     "name": "Telur Ayam",
-    "qty": 2,
+    "qty": 0,
     "unit": "pcs",
     "updatedBy": "Hadi Wijaya",
     "updatedAt": "31 Des 20.23",
-    "lastCalc": "1 + 1 = 2 pcs",
-    "lastType": "add",
+    "lastCalc": "2 - 2 = 0 pcs",
+    "lastType": "sub",
     "history": [
+      {
+        "calc": "2 - 2 = 0 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 20.23",
+        "type": "sub"
+      },
       {
         "calc": "1 + 1 = 2 pcs",
         "user": "Hadi Wijaya",
