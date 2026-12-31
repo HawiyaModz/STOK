@@ -1730,13 +1730,19 @@ export default [
   {
     "id": "prod-1794902887041-3p2a",
     "name": "Pete",
-    "qty": 0,
+    "qty": 1,
     "unit": "pcs",
-    "updatedBy": "Administrator",
-    "updatedAt": "30 Nov 22.08",
-    "lastCalc": "Reset stok: 1 → 0 pcs",
-    "lastType": "sub",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.08",
+    "lastCalc": "0 + 1 = 1 pcs",
+    "lastType": "add",
     "history": [
+      {
+        "calc": "0 + 1 = 1 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.08",
+        "type": "add"
+      },
       {
         "calc": "Reset stok: 1 → 0 pcs",
         "user": "Administrator",
