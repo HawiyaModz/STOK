@@ -1,5 +1,23 @@
 export default [
   {
+    "id": "prod-1798726006879-r1m0",
+    "name": "Kacang Teri Ulam",
+    "qty": 1,
+    "unit": "pcs",
+    "updatedBy": "Hadi Wijaya",
+    "updatedAt": "31 Des 21.06",
+    "lastCalc": "Stok awal: 1 pcs",
+    "lastType": "add",
+    "history": [
+      {
+        "calc": "Stok awal: 1 pcs",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 21.06",
+        "type": "add"
+      }
+    ]
+  },
+  {
     "id": "prod-1798725976220-g3sc",
     "name": "Daging Ulam",
     "qty": 7,
