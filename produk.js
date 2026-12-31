@@ -2156,13 +2156,19 @@ export default [
   {
     "id": "prod-1794914800906-kcq5",
     "name": "Tahu Semur",
-    "qty": 10,
+    "qty": 27,
     "unit": "porsi",
     "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 22.46",
-    "lastCalc": "0 + 10 = 10 porsi",
+    "updatedAt": "31 Des 23.01",
+    "lastCalc": "10 + 17 = 27 porsi",
     "lastType": "add",
     "history": [
+      {
+        "calc": "10 + 17 = 27 porsi",
+        "user": "Hadi Wijaya",
+        "time": "31 Des 23.01",
+        "type": "add"
+      },
       {
         "calc": "0 + 10 = 10 porsi",
         "user": "Hadi Wijaya",
