@@ -1196,13 +1196,19 @@ export default [
   {
     "id": "prod-1794918600469-rz5m",
     "name": "Bawang Putih",
-    "qty": 171,
+    "qty": 673,
     "unit": "gram",
-    "updatedBy": "Hadi Wijaya",
-    "updatedAt": "31 Des 21.43",
-    "lastCalc": "0 + 171 = 171 gram",
+    "updatedBy": "Naswan",
+    "updatedAt": "31 Des 23.20",
+    "lastCalc": "171 + 502 = 673 gram",
     "lastType": "add",
     "history": [
+      {
+        "calc": "171 + 502 = 673 gram",
+        "user": "Naswan",
+        "time": "31 Des 23.20",
+        "type": "add"
+      },
       {
         "calc": "0 + 171 = 171 gram",
         "user": "Hadi Wijaya",
